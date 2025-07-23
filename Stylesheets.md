@@ -69,6 +69,10 @@ A number that optionally has a decimal point. Default units are degrees (`deg`).
 
 ### About tags
 
+```xml
+<tag k="key" v="value>
+```
+
 - If there are no tags, then all ways match
 - If there are more than one tags, then all tags must be present in the geometry for there to be a match
 - The value `v=""` serves as a wildcard, matching any tag with the given key, regardless of its value
