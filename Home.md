@@ -1,0 +1,1 @@
+FreePaperMaps is a Java program that renders OpenStreetMap data to SVG. You can use it to make crisp maps based on your own styles using an easy-to-understand configuration format. You can use it to make static maps that you can print, embed in a website, or build on in programs such as Inkscape.
