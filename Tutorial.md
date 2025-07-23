@@ -48,3 +48,6 @@ freepapermaps -o map.svg -W 5in -s style.xml map.osm
 ```
 
 Here is an example from running this command on an OSM data file of Gonzales Elementary School in Santa Fe, New Mexico:
+
+![A map showing school grounds with a light purple background, dark purple buildings, and reddish-purple paths.](images/map-santa-fe.png)
+
