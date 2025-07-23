@@ -51,3 +51,19 @@ Here is an example from running this command on an OSM data file of Gonzales Ele
 
 ![A map showing school grounds with a light purple background, dark purple buildings, and reddish-purple paths.](images/map-santa-fe.png)
 
+From this example, we learn that:
+
+- You can set the map's background color with the `<setting>` element
+- You can have one or more `<way>`s in `<selectors>` that match all ways with the given tags
+- Each `<way>` has an id which you can then reference in the `<layers>`
+- The `<polyline>` layer is used to draw a line that can also be filled
+- We can specify attributes for `<layers>`, such as stroke and width
+- Layers are drawn from first to last in order, so the `building` layer is below the `path` layer on the map
+
+However, that is not it. FreePaperMaps supports drawing nodes as well. You can have more than one tag per selector. Also, `<polyline>` is not the only supported layer. Furthermore, the command-line interface has other options that I didn't discuss.
+
+To learn more about FreePaperMaps, check out these resources:
+
+- The examples in the [README](https://github.com/mrmaxguns/FreePaperMaps/blob/main/README.md)
+- The options help by running `freepapermaps --help`
+- Other pages on this Wiki
