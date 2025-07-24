@@ -16,6 +16,7 @@ A number that optionally has a decimal point. Default units are on-the-map milli
 - `cm`: centimeters
 - `m`: meters
 - `px`: pixels (1 px = (25.4 / 96) mm)
+- `pt`: points
 
 ### Cap
 
@@ -41,12 +42,40 @@ A positive integer value.
 
 A number that optionally has a decimal point. Default units are degrees (`deg`). Radians are supported (`rad`). Example: `3.14rad`.
 
+### Attribution position
+
+- `top-left`
+- `top-right`
+- `bottom-left`
+- `bottom-right`
+
+### String
+
+A sequence of any character.
+
 ## Settings
+
+Settings are written in key-value format:
+
+```
+<setting k="key" v="value"/>
+```
 
 ### Background color
 
-```xml
+```
 <setting k="background-color" v="Hex color"/>
+```
+
+### Attribution
+
+```
+<setting k="attribution-font" v="String (a font installed on your system)"/>
+<setting k="attribution-font-size" v="Length"/>
+<setting k="attribution-bg-color" v="Hex color"/>
+<setting k="attribution-text-color" v="Hex color"/>
+<setting k="attribution-position" v="Attribution position"/>
+<setting k="attribution-text" v="String"/>
 ```
 
 ## Selectors
