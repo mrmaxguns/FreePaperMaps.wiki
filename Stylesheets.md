@@ -57,19 +57,19 @@ A sequence of any character.
 
 Settings are written in key-value format:
 
-```
+```xml
 <setting k="key" v="value"/>
 ```
 
 ### Background color
 
-```
+```xml
 <setting k="background-color" v="Hex color"/>
 ```
 
 ### Attribution
 
-```
+```xml
 <setting k="attribution-font" v="String (a font installed on your system)"/>
 <setting k="attribution-font-size" v="Length"/>
 <setting k="attribution-bg-color" v="Hex color"/>
