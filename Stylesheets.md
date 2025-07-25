@@ -121,7 +121,8 @@ A *selector* is used to determine whether a style applies to a piece of geometry
 - Direct children of `<selectors>` should only be `<node>` and `<way>`
 - `<node>` and `<way>` can have zero ore more direct children, known as *expressions*
 - An *expression* is one of:
-  - `<tag>` (cannot contain children)
+  - `<tag>` (cannot contain children) - has a key and value
+    - **Wildcard**: the value of `""` matches any value. For example: `<tag k="building" v=""/>` matches all building types
   - `<and>` (must contain one or more *expressions*) - logical AND
   - `<or>` (must contain one or more *expressions*) - logical OR
   - `<not>` (must contain one or more *expressions*) - logical NOT
