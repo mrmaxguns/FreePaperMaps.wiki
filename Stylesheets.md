@@ -84,7 +84,7 @@ Settings are written in key-value format:
 
 ```xml
 <way id="Unique identifier">
-  ... tags (0 or more)
+  ... selectors (0 or more)
 </way>
 ```
 
@@ -92,19 +92,40 @@ Settings are written in key-value format:
 
 ```xml
 <node id="Unique identifier">
-  ... tags (0 or more)
+  ... selectors (0 or more)
 </node>
 ```
 
-### About tags
+### About selectors
+
+A *selector* is used to determine whether a style applies to a piece of geometry. For example, we can create a selector that only matches paved paths:
 
 ```xml
-<tag k="key" v="value>
+<!-- The outermost way tag is treated as an "and". -->
+<way id="paved-paths">
+  <or>
+    <key k="highway" v="footway"/>
+    <key k="highway" v="path"/>
+    <key k="highway" v="cycleway"/>
+  </or>
+  <or>
+    <key k="surface" v="paved"/>
+    <key k="surface" v="concrete"/>
+    <key k="surface" v="asphalt"/>
+  </or>
+</way>
 ```
 
-- If there are no tags, then all items of the given type (node or way) match
-- If there are multiple tags, then all tags must be present in the geometry for there to be a match
-- The value `v=""` serves as a wildcard, matching any tag with the given key, regardless of its value
+**Specification**:
+
+- Direct children of `<selectors>` should only be `<node>` and `<way>`
+- `<node>` and `<way>` can have zero ore more direct children, known as *expressions*
+- An *expression* is one of:
+  - `<tag>` (cannot contain children)
+  - `<and>` (must contain one or more *expressions*) - logical AND
+  - `<or>` (must contain one or more *expressions*) - logical OR
+  - `<not>` (must contain one or more *expressions*) - logical NOT
+- In the case of `<not>` and the top-level `<way>` tag, if there is more than one expression as children of those tags, then it is implied that the expressions are within an `<and>`
 
 ## Layers
 
