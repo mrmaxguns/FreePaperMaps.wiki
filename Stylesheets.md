@@ -166,3 +166,19 @@ Options:
 - `cap` (Cap): line end cap
 - `join` (Join): line join
 - `angle` (Angle): the angle in standard position from the x-axis of the first point in the polygon
+
+### Icon
+
+Draws an SVG icon centered on a node.
+
+```xml
+<icon ... />
+```
+
+Options:
+
+- **required** `ref`
+- **required** `path` (String): path to an SVG icon file
+- `fill` (Color): if specified, attempts to override the SVG's default colors to this color - best suited for simple, single-color SVGs
+- `width` (Length): a maximum width for the icon
+- `height` (Length): a maximum height for the icon
